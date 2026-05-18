@@ -1,5 +1,10 @@
 # Yaesu_CP2105_Driver_ESP32S3
 
+## Language
+
+* [English README](README.md)
+* 日本語（このページ）
+
 ESP32-S3 用  
 YAESU CAT通信向け  
 カスタム CP2105 USB Host ドライバー
